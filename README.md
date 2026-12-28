@@ -21,20 +21,16 @@ align="center">
 
 -->
 
-# Cpp related repo.
-
-<!-- 
 <p 
 align="center">
     <img 
-        src="Java_Advanced_Caption.png"
-        alt="Java advanced caption!"
-        id="Java_Advanced_Caption?trk=public_profile_see-credential" 
-        width="900" height="140"
+        src="Cpp_Realm_Caption.jpg"
+        alt="Cpp realm caption!"
+        id="Cpp_Realm_Caption?trk=public_profile_see-credential" 
+        width="900" height="200"
     /> <br>
-   <text>☕ Attempt to study <b>Java</b> itself! Some things which are <b>related</b> to advanced level! ☕</text>
+   <text> ⚙️ Attempt to study <b>C++</b> itself! Some things which are <b>related</b> to advanced level! ⚙️ </text>
 </p>
--->
     
 <p 
 align="center">
@@ -61,9 +57,9 @@ align="center">
         >
     </a>
     <br>
-    <a href="https://www.youtube.com/watch?v=lI7tMxzSJ7w" target="_blank">
+    <a href="#" target="_blank">
         <img
-            src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.gif"
+            src="Peon_Get_Devasted_By_The_Desctuctive_Pointers.jpg"
             alt="Wake up in morning and see hot things. After breakfast coffee, it's time to go to work!"
             id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
             style="height: 450px; width: 250px;"
@@ -235,22 +231,22 @@ align="center">
 
 #### Progress/Curriculum.
 
-- [ ] [Section 01](#) - Introduction
-- [ ] [Section 02](#) - Intro to C++
-- [ ] [Section 03](#) - First steps
-- [ ] [Section 04](#) - Variables and Constants
-- [ ] [Section 05](#) - Input and Output
-- [ ] [Section 06](#) - Flow control
-- [ ] [Section 07](#) - Functions
-- [ ] [Section 08](#) - Classes
-- [ ] [Section 09](#) - Scope
-- [ ] [Section 10](#) - Pointers
-- [ ] [Section 11](#) - Signals and Slots
-- [ ] [Section 12](#) - Casting
-- [ ] [Section 13](#) - Exception handling
-- [ ] [Section 14](#) - Templates
-- [ ] [Section 15](#) - Basic Qt Classes
-- [ ] [Section 16](#) - Additional information
+- [x] [Section 01](#) - Introduction. ✅
+- [x] [Section 02](#) - Intro to C++. ✅
+- [x] [Section 03](#) - First steps. ✅
+- [x] [Section 04](#) - Variables and Constants. ✅
+- [x] [Section 05](#) - Input and Output. ✅
+- [x] [Section 06](#) - Flow control. ✅
+- [x] [Section 07](#) - Functions. ✅
+- [x] [Section 08](#) - Classes. ✅
+- [x] [Section 09](#) - Scope. ✅
+- [x] [Section 10](#) - Pointers. ✅
+- [x] [Section 11](#) - Signals and Slots. ✅
+- [x] [Section 12](#) - Casting. ✅
+- [x] [Section 13](#) - Exception handling. ✅
+- [x] [Section 14](#) - Templates. ✅
+- [x] [Section 15](#) - Basic Qt Classes. ✅
+- [x] [Section 16](#) - Additional information. ✅
 
 #### Additional stuff.
 
