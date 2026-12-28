@@ -50,19 +50,18 @@ align="center">
     - `git config --global http.postBuffer 524288000`.
     - `git config --global core.longpaths true`.
 
-<!-- 
 <p 
 align="center">
     <a href="https://www.youtube.com/watch?v=8jrKl4teAjY" target="_blank">
         <img
-            src="Java_The_Movie_Trailer.gif"
-            alt="Can't get you out of my mind, Java!"
-            id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
+            src="Cpp_The_Movie_Trailer.jpg"
+            alt="I'm not a memory leak, but I can't stop thinking about you, Java!"
+            id="Cpp_The_Movie_Trailer?trk=public_profile_see-credential"
             style="height: 350px; width: 650px;"
         >
     </a>
     <br>
-    <a href="#" target="_blank">
+    <a href="https://www.youtube.com/watch?v=lI7tMxzSJ7w" target="_blank">
         <img
             src="Every_Morning_Starts_With_Hot_Things_The_Cofee_And_Java.gif"
             alt="Wake up in morning and see hot things. After breakfast coffee, it's time to go to work!"
@@ -70,25 +69,18 @@ align="center">
             style="height: 450px; width: 250px;"
         >
     </a>
-</p> -->
+</p> 
 
-<!-- 
-
-Todo add this.
 
 <p 
 align="center">
     <img
-        src="Java_Collections_From_Basics_To_Advanced_Caption.png"
-        alt="Java collections from basics to advanced caption!"
-        id="#?trk=public_profile_see-credential" 
+        src="Beginning_Cpp_Programming_From_Beginner_To_Beyond_Caption.png" 
+        alt="Beginning cpp programming from beginner to beyond caption!"
+        id="Beginning_Cpp_Programming_From_Beginner_To_Beyond_Caption?trk=public_profile_see-credential" 
         style="width:1600px;height:110px;"
     />
 </p> 
-
--->
-
-# Beginning Cpp Programming From Beginner To Beyond Description.
 
 <p
 align="center">
@@ -102,7 +94,7 @@ align="center">
 
 All course material from *Beginning Cpp Programming From Beginner To Beyond Description* by **Dr. Frank Mitropoulos** and **Tim Buchalka's Learn Programming Academy**!
 
-> While exploring opportunities to contribute to ♨️☕️**OpenJDK**☕️♨️, I realized that having a deep understanding of ☕️**Java**☕️, the ☕️⚙️**JVM**⚙️☕️, and ⚡️💻**C++**💻⚡️ is essential. Understanding Ja va at the language level is one thing, but knowing how the JVM works under the hood, how its components interact, and how native C++ code powers parts of the runtime is another challenge entirely. 🐟
+> While exploring opportunities to contribute to ♨️☕️ **OpenJDK** ☕️♨️, I realized that having a deep understanding of ☕️ **Java** ☕️, the ☕️⚙️ **JVM** ⚙️☕️, and ⚡️💻 **C++** 💻⚡️ is essential. Understanding Ja va at the language level is one thing, but knowing how the JVM works under the hood, how its components interact, and how native C++ code powers parts of the runtime is another challenge entirely. 🐟
 > 
 > A recent course I took, `Beginning C++ Programming – From Beginner to Beyond`, proved to be a valuable addition to my learning journey. It helped me strengthen my C++ fundamentals, including pointers, references, memory management, object-oriented programming, and the STL. Combined with my Java and JVM knowledge, these skills are helping me build a deeper understanding of the OpenJDK ecosystem, navigate its native code, investigate potential issues, and work toward meaningful open-source contributions. 🐟 <br><br> ~ *DevelopersCradle*
 
@@ -132,8 +124,8 @@ align="center">
     />
     <img
         src="Beginning_Cpp_Programming_From_Beginner_To_Beyond_Certificate.jpg"
-        alt="#!"
-        id="#?trk=public_profile_see-credential" 
+        alt="Beginning cpp programming from beginner to beyond certificate!"
+        id="Beginning_Cpp_Programming_From_Beginner_To_Beyond_Certificate?trk=public_profile_see-credential" 
         width="600"
     />
 </p>
@@ -180,7 +172,18 @@ align="center">
      * *Coding Exercise*:
         * [Coding Exercise xx:](#).
 
-# Qt 6 Core Beginners with C++.
+<p 
+align="center">
+    <img
+        src="Qt_06_Core_Beginners_With_Cpp_Caption.png" 
+        alt="Beginning cpp programming from beginner to beyond caption!"
+        id="Beginning_Cpp_Programming_From_Beginner_To_Beyond_Caption?trk=public_profile_see-credential" 
+        style="width:1600px;height:110px;"
+    />
+</p> 
+
+
+
 
 <p
 align="center">
@@ -232,7 +235,22 @@ align="center">
 
 #### Progress/Curriculum.
 
-- [x] [Section 01: Introduction](#).
+- [ ] [Section 01](#) - Introduction
+- [ ] [Section 02](#) - Intro to C++
+- [ ] [Section 03](#) - First steps
+- [ ] [Section 04](#) - Variables and Constants
+- [ ] [Section 05](#) - Input and Output
+- [ ] [Section 06](#) - Flow control
+- [ ] [Section 07](#) - Functions
+- [ ] [Section 08](#) - Classes
+- [ ] [Section 09](#) - Scope
+- [ ] [Section 10](#) - Pointers
+- [ ] [Section 11](#) - Signals and Slots
+- [ ] [Section 12](#) - Casting
+- [ ] [Section 13](#) - Exception handling
+- [ ] [Section 14](#) - Templates
+- [ ] [Section 15](#) - Basic Qt Classes
+- [ ] [Section 16](#) - Additional information
 
 #### Additional stuff.
 
