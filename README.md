@@ -9,12 +9,14 @@ align="center">
         alt="Jackson quick start json serialization with java made easy caption!"
         style="width:1600px;height:120px;"
     />
-</p> 
+</p>
+
 <p 
 align="center">
     <img
-        id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
+        src="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description.png"
         alt="Jackson quick start json serialization with java made easy description!"
+        id="Jackson_Quick_Start_JSON_Serialization_With_Java_Made_Easy_Description?trk=public_profile_see-credential" 
         style="width:590px; height:160px;"
     />
 </p>
@@ -27,7 +29,7 @@ align="center">
         src="Cpp_Realm_Caption.jpg"
         alt="Cpp realm caption!"
         id="Cpp_Realm_Caption?trk=public_profile_see-credential" 
-        width="900" height="200"
+        width="800" height="200"
     /> <br>
    <text> ⚙️ Attempt to study <b>C++</b> itself! Some things which are <b>related</b> to advanced level! ⚙️ </text>
 </p>
@@ -57,16 +59,15 @@ align="center">
         >
     </a>
     <br>
-    <a href="#" target="_blank">
+    <a href="https://github.com/developersCradle/cpp-repository#Cpp_The_Movie_Trailer?trk=public_profile_see-credential" target="_blank">
         <img
-            src="Peon_Get_Devasted_By_The_Desctuctive_Pointers.jpg"
+            src="Peon_Get_Devasted_By_The_Desctuctive_Pointers.gif"
             alt="Wake up in morning and see hot things. After breakfast coffee, it's time to go to work!"
             id="Java_The_Movie_Trailer?trk=public_profile_see-credential"
-            style="height: 450px; width: 250px;"
+            style="height: 450px; width: 350px;"
         >
     </a>
 </p> 
-
 
 <p 
 align="center">
